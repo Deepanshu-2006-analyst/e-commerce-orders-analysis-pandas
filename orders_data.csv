@@ -1,0 +1,31 @@
+Order_ID,Customer_Name,Product,Category,Quantity,Price,Discount,City,Order_Date
+1001,Rahul,Laptop,Electronics,1,55000,10,Delhi,2026-01-05
+1002,Priya,Shoes,Fashion,2,2500,5,Mumbai,2026-01-06
+1003,Aman,Smartphone,Electronics,1,22000,8,Jaipur,2026-01-06
+1004,Neha,T-Shirt,Fashion,3,800,10,Pune,2026-01-07
+1005,Rohan,Headphones,Electronics,2,3000,15,Delhi,2026-01-08
+1006,Anjali,Microwave,Home Appliances,1,12000,12,Lucknow,2026-01-09
+1007,Vikram,Book,Books,5,500,0,Chandigarh,2026-01-10
+1008,Sneha,Watch,Accessories,1,4500,5,Delhi,2026-01-10
+1009,Karan,Keyboard,Electronics,2,1800,10,Noida,2026-01-11
+1010,Pooja,Refrigerator,Home Appliances,1,35000,18,Indore,2026-01-12
+1011,Arjun,Tablet,Electronics,1,18000,7,Delhi,2026-01-13
+1012,Simran,Handbag,Fashion,1,3500,10,Mumbai,2026-01-13
+1013,Deepak,Monitor,Electronics,2,12000,10,Jaipur,2026-01-14
+1014,Ritika,Novel,Books,4,600,5,Pune,2026-01-15
+1015,Mohit,Office Chair,Furniture,1,7000,15,Delhi,2026-01-15
+1016,Kavya,Water Bottle,Home,3,600,5,Lucknow,2026-01-16
+1017,Nitin,Mouse,Electronics,2,900,10,Noida,2026-01-17
+1018,Meera,Sofa,Furniture,1,28000,20,Mumbai,2026-01-18
+1019,Yash,Air Conditioner,Home Appliances,1,42000,15,Delhi,2026-01-19
+1020,Aditi,Perfume,Beauty,2,2500,8,Jaipur,2026-01-20
+1021,Harsh,Backpack,Accessories,2,1800,10,Delhi,2026-01-21
+1022,Isha,Face Wash,Beauty,4,350,5,Pune,2026-01-22
+1023,Sachin,Printer,Electronics,1,9500,12,Noida,2026-01-23
+1024,Tanya,Dining Table,Furniture,1,18000,15,Lucknow,2026-01-24
+1025,Abhishek,Smart Watch,Electronics,2,8500,10,Mumbai,2026-01-25
+1026,Nisha,Jeans,Fashion,2,1800,5,Delhi,2026-01-26
+1027,Raj,Mixer Grinder,Home Appliances,1,4500,8,Indore,2026-01-27
+1028,Payal,Earrings,Accessories,3,1200,10,Jaipur,2026-01-28
+1029,Varun,Camera,Electronics,1,48000,12,Delhi,2026-01-29
+1030,Shreya,Lamp,Home,2,1500,5,Pune,2026-01-30
